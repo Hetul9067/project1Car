@@ -4,6 +4,7 @@
 # We defined all gpio pins in BCM mode and create a switch statment to test all
 #DC motor pwm -> 0-100
 # servo motor angle -> 15-110 ( 75 is straight , 110 is full right , 15 is full left)
+import utils.session
 import sys
 from time import sleep
 import RPi.GPIO as GPIO

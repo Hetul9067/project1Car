@@ -1,7 +1,6 @@
 *.pyc
 *.log
 
-.vscode/settings.json
 LaneDetection/Results/out_320_240.avi
 LaneDetection/Results/out_640_480.avi
 Control/__pycache__/Drive.cpython-36.pyc
@@ -16980,3 +16979,5 @@ log/latest_list
 Detection/Signs/__pycache__/SignDetectionApi.cpython-38.pyc
 Detection/Signs/__pycache__/SignDetectionApi.cpython-38.pyc
 Detection/Signs/__pycache__/SignDetectionApi.cpython-38.pyc
+config.bat
+node_modules
